@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студия</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">СТУДИЯ</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">Команда</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Галерея</a></li>
+        <li class="nav-item"><a class="nav-link" href="#news">Новости</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active slide-bg-1">
+      <div class="slide-inner text-center">
+        <div class="slide-title">CREATIO</div>
+        <div class="slide-sub">Искусство. Дизайн. Результат.</div>
+        <a href="#services" class="btn btn-red mt-4">Наши услуги</a>
+      </div>
+    </div>
+    <div class="carousel-item slide-bg-2">
+      <div class="slide-inner text-center">
+        <div class="slide-title">КОМАНДА</div>
+        <div class="slide-sub">Профессионалы своего дела</div>
+        <a href="#team" class="btn btn-red mt-4">Познакомиться</a>
+      </div>
+    </div>
+    <div class="carousel-item slide-bg-3">
+      <div class="slide-inner text-center">
+        <div class="slide-title">ПОРТФОЛИО</div>
+        <div class="slide-sub">Работы, которые говорят сами за себя</div>
+        <a href="#gallery" class="btn btn-red mt-4">Смотреть</a>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Услуги</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <div class="card-img-placeholder">
+            <i class="bi bi-brush"></i>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Дизайн</h5>
+            <p class="card-text flex-grow-1">Создаём визуальные концепции, которые работают на ваш бренд.</p>
+            <a href="#" class="btn btn-red mt-2 align-self-start">Подробнее</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <div class="card-img-placeholder">
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Разработка</h5>
+            <p class="card-text flex-grow-1">Современные сайты и приложения под любые задачи.</p>
+            <a href="#" class="btn btn-red mt-2 align-self-start">Подробнее</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <div class="card-img-placeholder">
+            <i class="bi bi-megaphone"></i>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Маркетинг</h5>
+            <p class="card-text flex-grow-1">Продвижение и стратегия, которая приводит клиентов.</p>
+            <a href="#" class="btn btn-red mt-2 align-self-start">Подробнее</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <div class="card-img-placeholder">
+            <i class="bi bi-camera-video"></i>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Видеопроизводство</h5>
+            <p class="card-text flex-grow-1">Рекламные ролики, корпоративное видео, монтаж.</p>
+            <a href="#" class="btn btn-red mt-2 align-self-start">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team-section" id="team">
+  <div class="container position-relative">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Команда</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="team-card p-3 text-center h-100">
+          <div class="team-avatar mb-3"><i class="bi bi-person"></i></div>
+          <div class="team-role mb-1">Арт-директор</div>
+          <div class="team-name mb-2">Алексей Петров</div>
+          <div class="team-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-telegram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="team-card p-3 text-center h-100">
+          <div class="team-avatar mb-3"><i class="bi bi-person"></i></div>
+          <div class="team-role mb-1">Lead Developer</div>
+          <div class="team-name mb-2">Мария Иванова</div>
+          <div class="team-socials">
+            <a href="#"><i class="bi bi-github"></i></a>
+            <a href="#"><i class="bi bi-telegram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="team-card p-3 text-center h-100">
+          <div class="team-avatar mb-3"><i class="bi bi-person"></i></div>
+          <div class="team-role mb-1">UX-дизайнер</div>
+          <div class="team-name mb-2">Дмитрий Соколов</div>
+          <div class="team-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-behance"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="team-card p-3 text-center h-100">
+          <div class="team-avatar mb-3"><i class="bi bi-person"></i></div>
+          <div class="team-role mb-1">Маркетолог</div>
+          <div class="team-name mb-2">Анна Смирнова</div>
+          <div class="team-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-telegram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="infographic-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Инфографика</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <span class="param-label">Дизайн</span>
+          <div class="progress flex-grow-1">
+            <div class="progress-bar" style="width:90%"></div>
+          </div>
+          <span class="param-result">90%</span>
+        </div>
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <span class="param-label">Разработка</span>
+          <div class="progress flex-grow-1">
+            <div class="progress-bar" style="width:75%"></div>
+          </div>
+          <span class="param-result">75%</span>
+        </div>
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <span class="param-label">Маркетинг</span>
+          <div class="progress flex-grow-1">
+            <div class="progress-bar" style="width:82%"></div>
+          </div>
+          <span class="param-result">82%</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <span class="param-label">Видео</span>
+          <div class="progress flex-grow-1">
+            <div class="progress-bar" style="width:65%"></div>
+          </div>
+          <span class="param-result">65%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="section-title">Галерея</h2>
+    </div>
+    <div class="gallery-filter text-center mb-4">
+      <button class="btn active">Все</button>
+      <button class="btn">Дизайн</button>
+      <button class="btn">Веб</button>
+      <button class="btn">Брендинг</button>
+      <button class="btn">Фото</button>
+    </div>
+    <div class="row g-2">
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+    </div>
+    <div class="row g-2 mt-0">
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+      <div class="col-4 col-md gallery-item"><div class="gallery-item w-100"><i class="bi bi-image"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="news-section" id="news">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Новости</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="news-card">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок новости</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть основная часть текста новости.</div>
+            <a href="#" class="btn btn-red mt-2" style="font-size:0.65rem;padding:.3rem .8rem;">Подробнее</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок новости</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть основная часть текста новости.</div>
+            <a href="#" class="btn btn-red mt-2" style="font-size:0.65rem;padding:.3rem .8rem;">Подробнее</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок новости</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть основная часть текста новости.</div>
+            <a href="#" class="btn btn-red mt-2" style="font-size:0.65rem;padding:.3rem .8rem;">Подробнее</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="news-card small">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть.</div>
+            <a href="#" class="btn btn-red mt-1" style="font-size:0.6rem;padding:.2rem .6rem;">Подробнее</a>
+          </div>
+        </div>
+        <div class="news-card small">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть.</div>
+            <a href="#" class="btn btn-red mt-1" style="font-size:0.6rem;padding:.2rem .6rem;">Подробнее</a>
+          </div>
+        </div>
+        <div class="news-card small">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть.</div>
+            <a href="#" class="btn btn-red mt-1" style="font-size:0.6rem;padding:.2rem .6rem;">Подробнее</a>
+          </div>
+        </div>
+        <div class="news-card small">
+          <div class="news-date"><span class="day">20</span><span class="month">мая</span></div>
+          <div class="news-body">
+            <div class="news-title">Заголовок</div>
+            <div class="news-text">Основная часть основная часть основная часть основная часть.</div>
+            <a href="#" class="btn btn-red mt-1" style="font-size:0.6rem;padding:.2rem .6rem;">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Форма обратной связи</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <div class="mb-4">
+          <label class="form-label">ФИО</label>
+          <input type="text" class="form-control" placeholder="тут писать">
+        </div>
+        <div class="mb-4">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="тут писать">
+        </div>
+        <div class="mb-4">
+          <label class="form-label">Телефон</label>
+          <input type="tel" class="form-control" placeholder="тут писать">
+        </div>
+        <div class="mb-5">
+          <label class="form-label">Сообщение</label>
+          <input type="text" class="form-control" placeholder="тут писать">
+        </div>
+        <div class="text-center">
+          <button class="btn btn-submit">Подписаться</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-0">© 2024 СТУДИЯ — Все права защищены</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.querySelectorAll('.gallery-filter .btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.gallery-filter .btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
